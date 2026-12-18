@@ -21,12 +21,12 @@ GitHub Actions workflow that compiles the PDF.
 .
 ├── main.tex                 # Main manuscript
 ├── SEC/
-│   ├── INTRO.tex            # Introduction
-│   ├── FORMULATION.tex      # Theory and formulation
-│   ├── IMPL.tex             # Numerical implementation
-│   ├── EX.tex               # Numerical examples
-│   ├── CONCLUSION.tex       # Conclusions
-│   └── APP.tex              # Appendix
+│   ├── 01-introduction.tex        # Introduction
+│   ├── 02-formulation.tex         # Theory and formulation
+│   ├── 03-implementation.tex      # Numerical implementation
+│   ├── 04-examples.tex            # Numerical examples
+│   ├── 05-conclusions.tex         # Conclusions
+│   └── A-appendix.tex             # Appendix
 ├── BIB.bib                  # BibTeX database
 ├── HIGHLIGHTS.tex           # Journal highlights
 ├── COVER_LETTER.tex         # Cover letter
